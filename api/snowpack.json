@@ -2,7 +2,7 @@
   "source": "USDA Natural Resources Conservation Service SNOTEL",
   "source_url": "https://www.nrcs.usda.gov/wps/portal/wcc/home/",
   "description": "Snow Water Equivalent (SWE) for Upper Colorado River Basin SNOTEL stations",
-  "last_updated": "2026-12-03T02:47:46.386830+00:00",
+  "last_updated": "2026-12-04T03:43:49.479366+00:00",
   "stations": [
     {
       "station_id": "356",

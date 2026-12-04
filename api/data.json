@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:47:46.386830+00:00",
+  "last_updated": "2026-12-04T03:43:49.479366+00:00",
   "coverage": {
     "region": "Colorado River Basin",
     "bbox": {
@@ -23,7 +23,7 @@
     "source_url": "https://waterservices.usgs.gov/",
     "description": "Real-time streamflow for Colorado River Basin gauges",
     "unit": "ft3/s (cubic feet per second)",
-    "last_updated": "2026-12-03T02:47:46.386830+00:00",
+    "last_updated": "2026-12-04T03:43:49.479366+00:00",
     "gauges": [
       {
         "site_id": "09095500",
@@ -32,9 +32,9 @@
         "longitude": -108.2661946,
         "parameter": "Streamflow",
         "latest": {
-          "value": 1130.0,
+          "value": 1220.0,
           "unit": "ft3/s",
-          "datetime": "2026-12-02T19:30:00.000-07:00",
+          "datetime": "2026-12-03T20:30:00.000-07:00",
           "qualifiers": [
             "P"
           ]
@@ -49,7 +49,7 @@
         "latest": {
           "value": 8350.0,
           "unit": "ft3/s",
-          "datetime": "2026-12-02T19:00:00.000-07:00",
+          "datetime": "2026-12-03T19:00:00.000-07:00",
           "qualifiers": [
             "P"
           ]
@@ -62,9 +62,9 @@
         "longitude": -113.363544,
         "parameter": "Streamflow",
         "latest": {
-          "value": 8490.0,
+          "value": 8370.0,
           "unit": "ft3/s",
-          "datetime": "2026-12-02T19:30:00.000-07:00",
+          "datetime": "2026-12-03T20:30:00.000-07:00",
           "qualifiers": [
             "P"
           ]
@@ -76,7 +76,7 @@
     "source": "USDA Natural Resources Conservation Service SNOTEL",
     "source_url": "https://www.nrcs.usda.gov/wps/portal/wcc/home/",
     "description": "Snow Water Equivalent (SWE) for Upper Colorado River Basin SNOTEL stations",
-    "last_updated": "2026-12-03T02:47:46.386830+00:00",
+    "last_updated": "2026-12-04T03:43:49.479366+00:00",
     "stations": [
       {
         "station_id": "356",
@@ -100,7 +100,7 @@
       "center_lon": -112.5,
       "radius_km": 300
     },
-    "last_updated": "2026-12-03T02:47:46.386830+00:00",
+    "last_updated": "2026-12-04T03:43:49.479366+00:00",
     "locations": [
       {
         "name": "Grand Canyon NPS",
@@ -218,199 +218,9 @@
       "min_lon": -115,
       "max_lon": -107
     },
-    "last_updated": "2026-12-03T02:47:46.386830+00:00",
-    "fire_count": 20,
+    "last_updated": "2026-12-04T03:43:49.479366+00:00",
+    "fire_count": 31,
     "fires": [
-      {
-        "latitude": 33.4182,
-        "longitude": -110.86695,
-        "brightness": 328.75,
-        "frp": 6.51,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "0841",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 41.8847,
-        "longitude": -110.08955,
-        "brightness": 323.76,
-        "frp": 4.51,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "1019",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 33.58615,
-        "longitude": -108.67863,
-        "brightness": 353.23,
-        "frp": 34.71,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 33.59001,
-        "longitude": -108.6798,
-        "brightness": 354.18,
-        "frp": 22.37,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 33.41595,
-        "longitude": -110.86143,
-        "brightness": 345.75,
-        "frp": 7.33,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 33.88398,
-        "longitude": -112.08957,
-        "brightness": 338.56,
-        "frp": 7.02,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.12882,
-        "longitude": -111.58035,
-        "brightness": 345.58,
-        "frp": 9.34,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.12765,
-        "longitude": -111.58557,
-        "brightness": 332.83,
-        "frp": 5.86,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.13315,
-        "longitude": -111.58186,
-        "brightness": 350.93,
-        "frp": 14.66,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.1363,
-        "longitude": -111.58866,
-        "brightness": 351.66,
-        "frp": 16.62,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.13748,
-        "longitude": -111.58337,
-        "brightness": 356.25,
-        "frp": 14.66,
-        "confidence": "low",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 35.14296,
-        "longitude": -111.57977,
-        "brightness": 333.51,
-        "frp": 8.45,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.51623,
-        "longitude": -112.58183,
-        "brightness": 340.97,
-        "frp": 7.72,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.51504,
-        "longitude": -112.58705,
-        "brightness": 355.29,
-        "frp": 7.72,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.5206,
-        "longitude": -112.58319,
-        "brightness": 331.59,
-        "frp": 7.72,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.51492,
-        "longitude": -112.58287,
-        "brightness": 343.24,
-        "frp": 8.01,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.51371,
-        "longitude": -112.58807,
-        "brightness": 350.67,
-        "frp": 9.6,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.5193,
-        "longitude": -112.58421,
-        "brightness": 340.06,
-        "frp": 8.01,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
-      {
-        "latitude": 37.51808,
-        "longitude": -112.58945,
-        "brightness": 327.25,
-        "frp": 9.6,
-        "confidence": "nominal",
-        "acq_date": "2026-12-01",
-        "acq_time": "2001",
-        "satellite": "N20"
-      },
       {
         "latitude": 38.55404,
         "longitude": -109.10075,
@@ -419,6 +229,306 @@
         "confidence": "nominal",
         "acq_date": "2026-12-02",
         "acq_time": "0822",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 41.88644,
+        "longitude": -110.08971,
+        "brightness": 326.31,
+        "frp": 4.06,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 41.88531,
+        "longitude": -110.08406,
+        "brightness": 304.09,
+        "frp": 3.1,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.7474,
+        "longitude": -111.82307,
+        "brightness": 312.1,
+        "frp": 1.72,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.73664,
+        "longitude": -111.82626,
+        "brightness": 320.98,
+        "frp": 4.23,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.73309,
+        "longitude": -111.8275,
+        "brightness": 339.94,
+        "frp": 4.23,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.72842,
+        "longitude": -111.82315,
+        "brightness": 317.27,
+        "frp": 1.6,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.73206,
+        "longitude": -111.82413,
+        "brightness": 326.64,
+        "frp": 3.08,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.73313,
+        "longitude": -111.82968,
+        "brightness": 312.05,
+        "frp": 3.08,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.7285,
+        "longitude": -111.82532,
+        "brightness": 319.87,
+        "frp": 3.08,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 36.38498,
+        "longitude": -114.87639,
+        "brightness": 302.98,
+        "frp": 0.88,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 36.35963,
+        "longitude": -114.91055,
+        "brightness": 297.09,
+        "frp": 0.47,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 36.35631,
+        "longitude": -114.91145,
+        "brightness": 309.76,
+        "frp": 1.73,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "0943",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 33.78543,
+        "longitude": -109.07327,
+        "brightness": 334.12,
+        "frp": 5.73,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "1923",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 32.44497,
+        "longitude": -114.91459,
+        "brightness": 345.92,
+        "frp": 6.27,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 32.44321,
+        "longitude": -114.91232,
+        "brightness": 334.02,
+        "frp": 3.99,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 32.44262,
+        "longitude": -114.91718,
+        "brightness": 333.91,
+        "frp": 3.99,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 33.56562,
+        "longitude": -108.68214,
+        "brightness": 352.12,
+        "frp": 7.82,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 33.56532,
+        "longitude": -108.68611,
+        "brightness": 330.49,
+        "frp": 3.48,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 34.66557,
+        "longitude": -111.1104,
+        "brightness": 340.99,
+        "frp": 6.95,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 34.66746,
+        "longitude": -111.1068,
+        "brightness": 331.28,
+        "frp": 4.74,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 34.66699,
+        "longitude": -111.11234,
+        "brightness": 325.08,
+        "frp": 4.74,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2103",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.57542,
+        "longitude": -108.45769,
+        "brightness": 336.32,
+        "frp": 5.7,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.58107,
+        "longitude": -108.45407,
+        "brightness": 340.84,
+        "frp": 5.7,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.58083,
+        "longitude": -108.45843,
+        "brightness": 356.08,
+        "frp": 5.7,
+        "confidence": "low",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.76146,
+        "longitude": -111.94794,
+        "brightness": 340.48,
+        "frp": 5.52,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.76638,
+        "longitude": -111.94312,
+        "brightness": 335.68,
+        "frp": 5.12,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.76594,
+        "longitude": -111.94828,
+        "brightness": 339.75,
+        "frp": 5.52,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.76551,
+        "longitude": -111.95338,
+        "brightness": 327.49,
+        "frp": 5.52,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.76463,
+        "longitude": -111.96371,
+        "brightness": 340.37,
+        "frp": 9.16,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
+        "satellite": "N20"
+      },
+      {
+        "latitude": 37.77402,
+        "longitude": -111.95936,
+        "brightness": 325.12,
+        "frp": 3.86,
+        "confidence": "nominal",
+        "acq_date": "2026-12-03",
+        "acq_time": "2105",
         "satellite": "N20"
       }
     ]
