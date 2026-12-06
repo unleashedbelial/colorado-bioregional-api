@@ -8,8 +8,8 @@
     "min_lon": -115,
     "max_lon": -107
   },
-  "last_updated": "2026-12-06T09:55:36.102887+00:00",
-  "fire_count": 6,
+  "last_updated": "2026-12-06T18:24:54.930181+00:00",
+  "fire_count": 13,
   "fires": [
     {
       "latitude": 36.35836,
@@ -69,6 +69,76 @@
       "confidence": "nominal",
       "acq_date": "2026-12-05",
       "acq_time": "2025",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 36.35624,
+      "longitude": -114.91468,
+      "brightness": 301.64,
+      "frp": 0.99,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0847",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 33.42047,
+      "longitude": -110.86325,
+      "brightness": 311.52,
+      "frp": 1.6,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0849",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 33.41605,
+      "longitude": -110.86398,
+      "brightness": 312.07,
+      "frp": 1.6,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0849",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 33.28335,
+      "longitude": -111.5909,
+      "brightness": 304.53,
+      "frp": 1.06,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0849",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 33.27873,
+      "longitude": -111.59149,
+      "brightness": 297.54,
+      "frp": 1.06,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0849",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 40.89167,
+      "longitude": -111.90935,
+      "brightness": 325.61,
+      "frp": 1.79,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0845",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 40.88871,
+      "longitude": -111.90789,
+      "brightness": 313.24,
+      "frp": 1.52,
+      "confidence": "nominal",
+      "acq_date": "2026-12-06",
+      "acq_time": "0845",
       "satellite": "N20"
     }
   ]
