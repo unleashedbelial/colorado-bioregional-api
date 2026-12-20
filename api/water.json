@@ -3,7 +3,7 @@
   "source_url": "https://waterservices.usgs.gov/",
   "description": "Real-time streamflow for Colorado River Basin gauges",
   "unit": "ft3/s (cubic feet per second)",
-  "last_updated": "2026-12-20T01:33:11.780433+00:00",
+  "last_updated": "2026-12-20T07:23:12.324632+00:00",
   "gauges": [
     {
       "site_id": "09095500",
@@ -12,9 +12,9 @@
       "longitude": -108.2661946,
       "parameter": "Streamflow",
       "latest": {
-        "value": 973.0,
+        "value": 1010.0,
         "unit": "ft3/s",
-        "datetime": "2026-12-19T17:15:00.000-07:00",
+        "datetime": "2026-12-19T21:30:00.000-07:00",
         "qualifiers": [
           "P"
         ]
@@ -29,7 +29,7 @@
       "latest": {
         "value": 8280.0,
         "unit": "ft3/s",
-        "datetime": "2026-12-19T17:00:00.000-07:00",
+        "datetime": "2026-12-19T21:00:00.000-07:00",
         "qualifiers": [
           "P"
         ]
@@ -42,9 +42,9 @@
       "longitude": -113.363544,
       "parameter": "Streamflow",
       "latest": {
-        "value": 8740.0,
+        "value": 8650.0,
         "unit": "ft3/s",
-        "datetime": "2026-12-19T17:30:00.000-07:00",
+        "datetime": "2026-12-19T21:30:00.000-07:00",
         "qualifiers": [
           "P"
         ]
