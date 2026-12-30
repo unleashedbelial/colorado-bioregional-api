@@ -8,8 +8,8 @@
     "min_lon": -115,
     "max_lon": -107
   },
-  "last_updated": "2026-12-30T11:00:18.340485+00:00",
-  "fire_count": 8,
+  "last_updated": "2026-12-30T18:19:16.583209+00:00",
+  "fire_count": 9,
   "fires": [
     {
       "latitude": 36.35752,
@@ -89,6 +89,16 @@
       "confidence": "high",
       "acq_date": "2026-12-29",
       "acq_time": "2116",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 36.35686,
+      "longitude": -114.91299,
+      "brightness": 302.48,
+      "frp": 0.85,
+      "confidence": "nominal",
+      "acq_date": "2026-12-30",
+      "acq_time": "0938",
       "satellite": "N20"
     }
   ]
