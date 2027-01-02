@@ -8,8 +8,8 @@
     "min_lon": -115,
     "max_lon": -107
   },
-  "last_updated": "2027-01-01T22:36:34.208744+00:00",
-  "fire_count": 17,
+  "last_updated": "2027-01-02T02:59:36.965001+00:00",
+  "fire_count": 24,
   "fires": [
     {
       "latitude": 33.4206,
@@ -179,6 +179,76 @@
       "confidence": "nominal",
       "acq_date": "2027-01-01",
       "acq_time": "1040",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 31.5549,
+      "longitude": -110.31383,
+      "brightness": 335.82,
+      "frp": 4.67,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 31.55328,
+      "longitude": -110.32297,
+      "brightness": 350.85,
+      "frp": 34.74,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 31.55838,
+      "longitude": -110.31468,
+      "brightness": 335.78,
+      "frp": 3.75,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 31.55677,
+      "longitude": -110.32382,
+      "brightness": 343.84,
+      "frp": 12.52,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 31.55757,
+      "longitude": -110.31925,
+      "brightness": 356.21,
+      "frp": 12.52,
+      "confidence": "low",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 32.09747,
+      "longitude": -107.08889,
+      "brightness": 346.68,
+      "frp": 4.79,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
+      "satellite": "N20"
+    },
+    {
+      "latitude": 33.41812,
+      "longitude": -110.86398,
+      "brightness": 343.77,
+      "frp": 32.25,
+      "confidence": "nominal",
+      "acq_date": "2027-01-01",
+      "acq_time": "2021",
       "satellite": "N20"
     }
   ]
